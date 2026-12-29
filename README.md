@@ -1,2 +1,3 @@
-# qa-live-android-qa-live-my82nnzw
-QA live Android Kotlin vault app fixture
+# QA Vault Android
+
+Production-like Kotlin Android vault app with EncryptedSharedPreferences session storage, auth repository and password validation tests.
